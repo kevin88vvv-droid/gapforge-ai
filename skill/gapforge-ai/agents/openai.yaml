@@ -1,0 +1,4 @@
+interface:
+  display_name: "GapForge AI"
+  short_description: "Mine agent logs for skill and product opportunities"
+  default_prompt: "Use $gapforge-ai to find unmet capabilities in my agent work and generate a validated product opportunity."

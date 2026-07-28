@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gapforge-ai"
+version = "0.1.0"
+description = "Local-first capability-gap mining for AI agent session logs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "GapForge AI"}]
+keywords = ["ai-agents", "agent-skills", "codex", "claude", "openclaw"]
+
+[project.scripts]
+gapforge = "gapforge_ai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
