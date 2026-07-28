@@ -49,6 +49,8 @@ GapForge AI Pro adds cross-agent source summaries, opt-in GitHub market
 validation, starter-skill generation, a product brief, Gumroad-ready copy,
 test plans, and a local HTML opportunity dashboard.
 
+[Buy GapForge AI Pro on Gumroad](https://kevinspark7706.gumroad.com/l/gapforge-ai-pro)
+
 ## License
 
 The Lite edition is MIT licensed.
